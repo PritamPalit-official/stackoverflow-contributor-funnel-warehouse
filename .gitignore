@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.env
+*.duckdb
+*.duckdb.wal
+data/export/*.csv
+data/raw/*.csv
+service_account*.json
