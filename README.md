@@ -9,6 +9,8 @@
 
 Dual-engine **BigQuery + DuckDB** product & community analytics warehouse for **`bigquery-public-data.stackoverflow`**, modeling multi-tag `UNNEST` bridge tables with **0.00% post-count inflation**, `FIRST_VALUE` + `PERCENTILE_CONT` response SLAs, and the **First Question → Accepted Answer <24h → 90-Day Repeat Contributor Retention** onboarding funnel.
 
+
+**Live Streamlit App:** [https://pritampalit-official-stackoverflow-contributor-funne-app-agbkw9.streamlit.app/](https://pritampalit-official-stackoverflow-contributor-funne-app-agbkw9.streamlit.app/)
 </div>
 
 ---
